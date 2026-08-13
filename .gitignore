@@ -1,0 +1,24 @@
+# Generated at runtime
+.data_cache/
+runs/
+reports/
+catboost_info/
+*.log
+
+# Local configuration (copy config.example.json -> config.json)
+config.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

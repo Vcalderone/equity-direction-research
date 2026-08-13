@@ -1,0 +1,12 @@
+# Core dependencies — floor versions verified against Python 3.14.
+yfinance>=0.2.40
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+scipy>=1.10
+matplotlib>=3.7
+
+# Optional gradient-boosting backends (pipeline degrades gracefully without):
+# xgboost>=2.0
+# lightgbm>=4.0
+# catboost>=1.2

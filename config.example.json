@@ -1,0 +1,16 @@
+{
+  "_comment": "Example configuration overrides. Copy to config.json and run: python stock_predictor.py SPY --config config.json. Keys are case-insensitive names of the UPPER_CASE configuration constants in stock_predictor.py; CLI flags take precedence over this file.",
+  "lookback_years": 10,
+  "wf_splits": 8,
+  "wf_embargo": 5,
+  "min_train_days": 750,
+  "holdout_fraction": 0.15,
+  "execution_lag_days": 1,
+  "cost_bps": 1.0,
+  "long_short": true,
+  "vol_targeting": true,
+  "vol_target_annual": 0.10,
+  "max_leverage": 1.5,
+  "calibrate": true,
+  "optimize_threshold": true
+}
